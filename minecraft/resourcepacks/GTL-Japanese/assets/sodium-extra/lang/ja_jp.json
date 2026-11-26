@@ -1,0 +1,6 @@
+{
+  "sodium-extra.option.fog_type": "霧の変更方式",
+  "sodium-extra.option.fog_type.default": "デフォルト",
+  "sodium-extra.option.fog_type.mod_compat": "MOD互換",
+  "sodium-extra.option.fog_type.tooltip": "霧の変更方法を設定します。\nデフォルト - sodium-extraと同じ\nMOD互換 - Forgeのイベント経由で、MODとの互換性が向上します (元は #48 の修正)\n\n警告！\nMOD互換を使うと霧の設定が無視される場合があります！これはバグではありません！"
+}

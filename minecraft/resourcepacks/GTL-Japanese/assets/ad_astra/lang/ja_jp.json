@@ -1,0 +1,13 @@
+{
+  "config.ad_astra.deshTierEnergyCapacity": "デッシュTierのエネルギー容量",
+  "config.ad_astra.deshTierFluidCapacity": "デッシュTierの最大流体容量",
+  "config.ad_astra.deshTierMaxEnergyInOut": "デッシュTierの最大エネルギー入出力",
+  "config.ad_astra.ironTierEnergyCapacity": "鉄Tierのエネルギー容量",
+  "config.ad_astra.ironTierMaxEnergyInOut": "鉄Tierの最大エネルギー入出力",
+  "config.ad_astra.ostrumTierEnergyCapacity": "オストラムTierのエネルギー容量",
+  "config.ad_astra.ostrumTierFluidCapacity": "オストラムTierの最大流体容量",
+  "config.ad_astra.ostrumTierMaxEnergyInOut": "オストラムTierの最大エネルギー入出力",
+  "config.ad_astra.steelTierEnergyCapacity": "スチールTierのエネルギー容量",
+  "config.ad_astra.steelTierFluidCapacity": "スチールTierの最大流体容量",
+  "config.ad_astra.steelTierMaxEnergyInOut": "スチールTierの最大エネルギー入出力"
+}

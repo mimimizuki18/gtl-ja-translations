@@ -1,0 +1,9 @@
+{
+  "block.mae2.cloud_chamber": "半鮮やかなガラス",
+  "gui.mae2.faulty.aoe": "範囲貼り付け: %1$sx%1$s",
+  "gui.mae2.faulty.decrement": "減少",
+  "gui.mae2.faulty.global": "全体貼り付け",
+  "gui.mae2.faulty.increment": "増加",
+  "gui.mae2.faulty.radius": "%1$sx%1$s",
+  "item.mae2.faulty_card": "不良メモリーカード"
+}

@@ -1,0 +1,21 @@
+{
+  "block.travelanchors.travel_anchor": "トラベルアンカー",
+  "enchantment.travelanchors.range": "範囲",
+  "enchantment.travelanchors.range.desc": "レベルごとにテレポートの範囲を広げます",
+  "enchantment.travelanchors.teleportation": "テレポート",
+  "enchantment.travelanchors.teleportation.desc": "トラベルスタッフ以外のツールにテレポート能力を付与します",
+  "item.travelanchors.travel_staff": "トラベルスタッフ",
+  "itemGroup.travelanchors": "トラベルアンカー",
+  "screen.travelanchors.nameless": "使用するには名前を入力してください",
+  "screen.travelanchors.search": "検索",
+  "screen.travelanchors.travel_anchor": "トラベルアンカー",
+  "tooltip.travelanchors.travel_anchor_block": "トラベルスタッフかテレポートのエンチャントでこれを見るとテレポートします。",
+  "tooltip.travelanchors.travel_staff": "スニーク+右クリックで短距離テレポート。トラベルアンカーを見るとワープします。",
+  "travelanchors.hop.fail": "移動先が塞がれています。",
+  "travelanchors.lock.button": "ロック",
+  "travelanchors.lock.interact": "このアンカーはロックされています。棒で右クリックするとロックを解除します。",
+  "travelanchors.lock.locked": "このアンカーをロックしました。",
+  "travelanchors.lock.unlocked": "このアンカーのロックを解除しました。",
+  "travelanchors.tp.fail": "トラベルアンカーが見つかりません。",
+  "travelanchors.tp.success": "%sにテレポートしました。"
+}

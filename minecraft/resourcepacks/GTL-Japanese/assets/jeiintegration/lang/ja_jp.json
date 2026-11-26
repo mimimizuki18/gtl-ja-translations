@@ -1,0 +1,22 @@
+{
+  "_comment": "ツールチップ",
+  "config.jeiintegration.tooltips.burnTimeTooltipMode": "燃焼時間のツールチップ",
+  "config.jeiintegration.tooltips.durabilityTooltipMode": "耐久値のツールチップ",
+  "config.jeiintegration.tooltips.enchantabilityTooltipMode": "エンチャント適性のツールチップ",
+  "config.jeiintegration.tooltips.foodTooltipMode": "満腹度/隠し満腹度のツールチップ",
+  "config.jeiintegration.tooltips.maxStackSizeTooltipMode": "最大スタック数のツールチップ",
+  "config.jeiintegration.tooltips.nbtTooltipMode": "NBTデータのツールチップ",
+  "config.jeiintegration.tooltips.registryNameTooltipMode": "レジストリ名のツールチップ",
+  "config.jeiintegration.tooltips.tagsTooltipMode": "タグのツールチップ",
+  "config.jeiintegration.tooltips.translationKeyTooltipMode": "翻訳キーのツールチップ",
+  "tooltip.jeiintegration.burnTime": "燃焼時間 :",
+  "tooltip.jeiintegration.durability": "耐久値:",
+  "tooltip.jeiintegration.enchantability": "エンチャント適性:",
+  "tooltip.jeiintegration.hunger": "満腹度:",
+  "tooltip.jeiintegration.maxStackSize": "最大スタック数:",
+  "tooltip.jeiintegration.nbtTagData": "NBT:",
+  "tooltip.jeiintegration.registryName": "ID:",
+  "tooltip.jeiintegration.saturation": "隠し満腹度:",
+  "tooltip.jeiintegration.tags": "タグ:",
+  "tooltip.jeiintegration.translationKey": "翻訳キー:"
+}
